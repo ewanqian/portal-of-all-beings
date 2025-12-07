@@ -1,4 +1,4 @@
-### 众生之门（Portal of All Beings）
+### 众生之门：罗小黑战记开源AI文本游戏（Portal of All Beings）
 
 [![GitHub stars](https://img.shields.io/github/stars/ewanqian/portal-of-all-beings.svg?style=social)](https://github.com/ewanqian/portal-of-all-beings/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/ewanqian/portal-of-all-beings.svg?style=social)](https://github.com/ewanqian/portal-of-all-beings/network/members)

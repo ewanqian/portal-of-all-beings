@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>众生之门 - Portal of All Beings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="status-bar">
+            <div class="status-item">
+                <span class="status-label">觉知</span>
+                <span id="awareness" class="status-value">0</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">熵</span>
+                <span id="entropy" class="status-value">0</span>
+            </div>
+            <div class="status-item">
+                <span class="status-label">阵营</span>
+                <span id="alignment" class="status-value">-</span>
+            </div>
+        </div>
+        
+        <div id="scene-container">
+            <div id="scene-text"></div>
+        </div>
+        
+        <div id="choices-container"></div>
+        
+        <div id="skills-bar">
+            <button class="skill-btn" data-skill="observe">观察</button>
+            <button class="skill-btn" data-skill="listen">倾听</button>
+            <button class="skill-btn" data-skill="sense">感受</button>
+            <button class="skill-btn" data-skill="touch">接触</button>
+            <button class="skill-btn" data-skill="approach">接近</button>
+            <button class="skill-btn" data-skill="wait">停留</button>
+            <button class="skill-btn" data-skill="record">记录</button>
+            <button class="skill-btn" data-skill="interpret">理解</button>
+            <button class="skill-btn" data-skill="doubt">怀疑</button>
+        </div>
+    </div>
+    
+    <script src="nodes.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
